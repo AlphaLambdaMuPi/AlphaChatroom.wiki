@@ -12,7 +12,7 @@ Channel:
 ```json
 {
   "type": "CALL",
-  "funcname": "funcname"
+  "funcname": "funcname",
   "params": "params"
 }
 ```
