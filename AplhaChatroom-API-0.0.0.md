@@ -11,9 +11,9 @@ Channel:
 
 ```json
 {
-    "type": "CALL",
-    "funcname": "funcname",
-    "params": "params"
+  "type": "CALL",
+  "funcname": "funcname"
+  "params": "params"
 }
 ```
 `params` is a json string (list)
