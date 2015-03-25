@@ -29,25 +29,31 @@ Channel:
 
 # Server
 
-### `join(channel)`  
+**`join(channel)`**  
 `channel`: channel name | `str`  
 加入或創建一個 channel (room)  
   
-### `leave(channel)`  
+**`leave(channel)`**  
 `channel`: channel name | `str`  
 離開 channel (room) ，如果本來就不在裡面會什麼都不發生
   
-### `route_message(target, msg)`  
+**`route_message(target, msg)`**  
 `target_type`: "CHANNEL" or "USER" | `str`  
 `target`: target name | `str`  
 `msg`: 要傳送的訊息 | `str`  
 將 `msg` 送給 `target`  
   
-### `set_nick(new_nick)`
-`new_nick`: new nickname | `str`
+**`set_nick(new_nick)`**  
+`new_nick`: new nickname | `str`  
 
 # Client
 
-`get_message(from, msg)`  
-`from`: ("CHANNEL" or "USER", name)  
-`msg`: string  
+**`init_conn(server_name, nick)`**  
+`server_name`: the name of server (just like a nick) | `str`  
+`nick`: your current nick | `str`  
+  
+**`get_message(fr_type, fr, msg)`**  
+`fr_type`: "CHANNEL" or "USER" | `str`  
+`fr`: the name of where msg from | `str`  
+`msg`: 要傳送的訊息 | `str`  
+從 `fr` 取得 `msg`  
