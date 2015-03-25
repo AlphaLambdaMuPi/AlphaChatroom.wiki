@@ -27,14 +27,6 @@ Channel:
 }
 ```
 
-## error message
-```
-{
-  "type": "ERROR",
-  "msg": error_message
-}
-```
-
 # Server
 
 `join(channel)`  
