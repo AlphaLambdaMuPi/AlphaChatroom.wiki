@@ -37,7 +37,7 @@ Channel:
 `channel`: channel name | `str`  
 離開 channel (room) ，如果本來就不在裡面會什麼都不發生
   
-**`route_message(target, msg)`**  
+**`route_message(target_type, target, msg)`**  
 `target_type`: "CHANNEL" or "USER" | `str`  
 `target`: target name | `str`  
 `msg`: 要傳送的訊息 | `str`  
