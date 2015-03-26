@@ -2,7 +2,7 @@
 
 User:
 - nickname
-- channels
+- own_channels
 
 Channel:
 - users
@@ -30,30 +30,30 @@ Channel:
 # Server
 
 **`join(channel)`**  
-`channel`: channel name | `str`  
+`channel`|`str`: channel name  
 加入或創建一個 channel (room)  
   
 **`leave(channel)`**  
-`channel`: channel name | `str`  
+`channel`|`str`: channel name  
 離開 channel (room) ，如果本來就不在裡面會什麼都不發生
   
 **`route_message(target_type, target, msg)`**  
-`target_type`: "CHANNEL" or "USER" | `str`  
-`target`: target name | `str`  
-`msg`: 要傳送的訊息 | `str`  
+`target_type`|`str`: "CHANNEL" or "USER"  
+`target`|`str`: target name  
+`msg`|`str`: 要傳送的訊息  
 將 `msg` 送給 `target`  
   
 **`set_nick(new_nick)`**  
-`new_nick`: new nickname | `str`  
+`new_nick`|`str`: new nickname  
 
 # Client
 
 **`init_conn(server_name, nick)`**  
-`server_name`: the name of server (just like a nick) | `str`  
-`nick`: your current nick | `str`  
+`server_name`|`str`: the name of server (just like a nick)  
+`nick`|`str`: your current nick  
   
-**`get_message(fr_type, fr, msg)`**  
-`fr_type`: "CHANNEL" or "USER" | `str`  
-`fr`: the name of where msg from | `str`  
-`msg`: 要傳送的訊息 | `str`  
+**`get_message(msg, fr, channel)`**  
+`msg`|`str`: 傳送過來的訊息  
+`fr`|`str`: the name of where msg from  
+`channel`|`str`: the name of channel that the message belongs to (will be `null` if this is a direct message)  
 從 `fr` 取得 `msg`  
