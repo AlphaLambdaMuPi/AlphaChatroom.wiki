@@ -68,3 +68,10 @@ Get the channel the user is currently on
 
 **`request_users_in_channel(ch)`**  
 `ch`|`str`: The channel client requested  
+
+## Client
+**`get_channels()`**
+Reply from `request_channels`
+
+**`get_users_in_channel(ch)`**
+Reply from `request_users_in_channel`
