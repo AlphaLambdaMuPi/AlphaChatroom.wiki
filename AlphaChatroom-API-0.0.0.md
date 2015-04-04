@@ -60,11 +60,11 @@ Channel:
 
 # To Do
 ## Server
-**`set_avatar(base64pic)`**
-`base64pic`|`base64str`: A base64 string representation of the user's avatar
+**`set_avatar(base64pic)`**  
+`base64pic`|`base64str`: A base64 string representation of the user's avatar  
 
-**`request_channels()`**
-Get the channel the user is currently on
+**`request_channels()`**  
+Get the channel the user is currently on  
 
-**`request_users_in_channel(ch)`**
-`ch`|`str`: The channel client requested
+**`request_users_in_channel(ch)`**  
+`ch`|`str`: The channel client requested  
