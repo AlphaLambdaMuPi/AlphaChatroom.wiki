@@ -57,3 +57,14 @@ Channel:
 `fr`|`str`: the name of where msg from  
 `channel`|`str`: the name of channel that the message belongs to (will be `null` if this is a direct message)  
 從 `fr` 取得 `msg`  
+
+# To Do
+## Server
+**`set_avatar(base64pic)`**
+`base64pic`|`base64str`: A base64 string representation of the user's avatar
+
+**`request_channels()`**
+Get the channel the user is currently on
+
+**`request_users_in_channel(ch)`**
+`ch`|`str`: The channel client requested
