@@ -46,6 +46,15 @@ Channel:
 **`set_nick(new_nick)`**  
 `new_nick`|`str`: new nickname  
 
+**`set_avatar(base64pic)`**  
+`base64pic`|`base64str`: A base64 string representation of the user's avatar  
+
+**`request_channels()`**  
+Get the channel the user is currently on  
+
+**`request_users_in_channel(ch)`**  
+`ch`|`str`: The channel client requested  
+
 # Client
 
 **`init_conn(server_name, nick)`**  
@@ -58,20 +67,21 @@ Channel:
 `channel`|`str`: the name of channel that the message belongs to (will be `null` if this is a direct message)  
 從 `fr` 取得 `msg`  
 
-# To Do
-## Server
-**`set_avatar(base64pic)`**  
-`base64pic`|`base64str`: A base64 string representation of the user's avatar  
-
-**`request_channels()`**  
-Get the channel the user is currently on  
-
-**`request_users_in_channel(ch)`**  
-`ch`|`str`: The channel client requested  
-
-## Client
 **`get_channels(list)`**
 Reply from `request_channels`
 
 **`get_users_in_channel(ch, list)`**
 Reply from `request_users_in_channel`
+
+# To Do
+## Server
+**`request_sending_file_token(channel)`**
+Request a token to send a file
+
+**`get_file(token, base64f)`**
+Server get the file. `base64f` will be a string of length
+not exceeding `1024` chars
+
+## Client
+**`get_sending_file_token(token)`**
+Receive from `request_sending_file_token`
